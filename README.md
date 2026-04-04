@@ -7,7 +7,8 @@
 </p>
 
 > <p align="center"><strong>Binyuan Huang<sup>1</sup>, Yuning Lu<sup>2,†</sup>, Weinan Jia<sup>2</sup>, Hualiang Wang<sup>3</sup>, Mu Liu<sup>4</sup>, Daiqing Yang<sup>1</sup></strong></p>
-<p align="center"><sup>†</sup>Corresponding author</p>
+> <p align="center"><sup>1</sup>Wuhan University &nbsp; | &nbsp; <sup>2</sup>University of Science and Technology of China &nbsp; | &nbsp; <sup>3</sup>Hong Kong University of Science and Technology &nbsp; | &nbsp; <sup>4</sup>Tsinghua University</p>
+> <p align="center"><sup>†</sup>Corresponding author</p>
 
 
 PoCo (Position Embedding as a Context Controller) targets multi-reference, multi-shot video generation, where visually or semantically overlapping references often lead to reference confusion and incorrect shot-to-reference grounding.
