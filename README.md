@@ -46,9 +46,9 @@ GIF previews are shown below. Click each preview to open the full `.mp4`.
 
 | Case | @Character1 | @Character2 | Video |
 | --- | --- | --- | --- |
-| Case 1 | <img src="assets/cases/demo1/ref1_sq.png" width="160" height="160" alt="Case 1 reference 1"> | <img src="assets/cases/demo1/ref2_sq.png" width="160" height="160" alt="Case 1 reference 2"> | <a href="assets/cases/demo1/demo1.mp4"><img src="assets/cases/demo1/demo1.gif" width="220" alt="Case 1 GIF preview"></a> |
-| Case 2 | <img src="assets/cases/demo2/ref1_sq.png" width="160" height="160" alt="Case 2 reference 1"> | <img src="assets/cases/demo2/ref2_sq.png" width="160" height="160" alt="Case 2 reference 2"> | <a href="assets/cases/demo2/demo2.mp4"><img src="assets/cases/demo2/demo2.gif" width="220" alt="Case 2 GIF preview"></a> |
-| Case 3 | <img src="assets/cases/demo3/ref1_sq.png" width="160" height="160" alt="Case 3 reference 1"> | <img src="assets/cases/demo3/ref2_sq.png" width="160" height="160" alt="Case 3 reference 2"> | <a href="assets/cases/demo3/demo3.mp4"><img src="assets/cases/demo3/demo3.gif" width="220" alt="Case 3 GIF preview"></a> |
+| Case 1 | <img src="assets/cases/demo1/ref1_sq.png" width="160" height="160" alt="Case 1 reference 1"> | <img src="assets/cases/demo1/ref2_sq.png" width="160" height="160" alt="Case 1 reference 2"> | [![Case 1 GIF preview](assets/cases/demo1/demo1.gif)](assets/cases/demo1/demo1.mp4) |
+| Case 2 | <img src="assets/cases/demo2/ref1_sq.png" width="160" height="160" alt="Case 2 reference 1"> | <img src="assets/cases/demo2/ref2_sq.png" width="160" height="160" alt="Case 2 reference 2"> | [![Case 2 GIF preview](assets/cases/demo2/demo2.gif)](assets/cases/demo2/demo2.mp4) |
+| Case 3 | <img src="assets/cases/demo3/ref1_sq.png" width="160" height="160" alt="Case 3 reference 1"> | <img src="assets/cases/demo3/ref2_sq.png" width="160" height="160" alt="Case 3 reference 2"> | [![Case 3 GIF preview](assets/cases/demo3/demo3.gif)](assets/cases/demo3/demo3.mp4) |
 
 ### Hard Cases: Identity Exchange Control Under Semantic Overlap
 
@@ -59,8 +59,8 @@ These cases highlight scenarios where references share highly overlapping semant
 
 | Case | @Character1 | @Character2 | Video A | Video B |
 | --- | --- | --- | --- | --- |
-| Hard Case 1 | <img src="assets/cases/demo5/ref1_sq.jpg" width="160" height="160" alt="Hard Case 1 reference 1"> | <img src="assets/cases/demo5/ref2_sq.jpg" width="160" height="160" alt="Hard Case 1 reference 2"> | <a href="assets/cases/demo5/poco_group2_confuse1.mp4"><img src="assets/cases/demo5/poco_group2_confuse1.gif" width="180" alt="Hard Case 1 Video A GIF preview"></a> | <a href="assets/cases/demo5/poco_group2_confuse2.mp4"><img src="assets/cases/demo5/poco_group2_confuse2.gif" width="180" alt="Hard Case 1 Video B GIF preview"></a> |
-| Hard Case 2 | <img src="assets/cases/demo6/ref1_sq.png" width="160" height="160" alt="Hard Case 2 reference 1"> | <img src="assets/cases/demo6/ref2_sq.png" width="160" height="160" alt="Hard Case 2 reference 2"> | <a href="assets/cases/demo6/poco_group9_confuse1.mp4"><img src="assets/cases/demo6/poco_group9_confuse1.gif" width="180" alt="Hard Case 2 Video A GIF preview"></a> | <a href="assets/cases/demo6/poco_group9_confuse2.mp4"><img src="assets/cases/demo6/poco_group9_confuse2.gif" width="180" alt="Hard Case 2 Video B GIF preview"></a> |
+| Hard Case 1 | <img src="assets/cases/demo5/ref1_sq.jpg" width="160" height="160" alt="Hard Case 1 reference 1"> | <img src="assets/cases/demo5/ref2_sq.jpg" width="160" height="160" alt="Hard Case 1 reference 2"> | [![Hard Case 1 Video A GIF preview](assets/cases/demo5/poco_group2_confuse1.gif)](assets/cases/demo5/poco_group2_confuse1.mp4) | [![Hard Case 1 Video B GIF preview](assets/cases/demo5/poco_group2_confuse2.gif)](assets/cases/demo5/poco_group2_confuse2.mp4) |
+| Hard Case 2 | <img src="assets/cases/demo6/ref1_sq.png" width="160" height="160" alt="Hard Case 2 reference 1"> | <img src="assets/cases/demo6/ref2_sq.png" width="160" height="160" alt="Hard Case 2 reference 2"> | [![Hard Case 2 Video A GIF preview](assets/cases/demo6/poco_group9_confuse1.gif)](assets/cases/demo6/poco_group9_confuse1.mp4) | [![Hard Case 2 Video B GIF preview](assets/cases/demo6/poco_group9_confuse2.gif)](assets/cases/demo6/poco_group9_confuse2.mp4) |
 
 ## 🧩 Pipeline
 
