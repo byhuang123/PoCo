@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://poco-multiref-multishot.github.io/"><img src="https://img.shields.io/badge/Project-Page-2f80ed" alt="Project Page"></a>
-  <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b" alt="arXiv Paper">
+  <a href="https://arxiv.org/pdf/2604.03738v1"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b" alt="arXiv Paper"></a>
   <img src="https://img.shields.io/badge/CVPR-2026-0a7f2e" alt="CVPR 2026">
 </p>
 
